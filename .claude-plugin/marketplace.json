@@ -1,0 +1,24 @@
+{
+  "name": "hallmark",
+  "id": "hallmark",
+  "owner": {
+    "name": "dberzan"
+  },
+  "metadata": {
+    "description": "Vendored fork of Nutlope/hallmark, frozen at the vetted commit. Claude manifest added by dberzan; upstream ships none.",
+    "version": "1.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hallmark",
+      "source": "./",
+      "description": "Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Nutlope"
+      },
+      "keywords": ["design", "ui", "landing-page", "audit", "redesign"],
+      "category": "design"
+    }
+  ]
+}
